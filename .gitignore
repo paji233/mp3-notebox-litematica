@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+# 不上传用户音频文件与本地生成产物
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.litematic
+放入MP3/*
+!放入MP3/.gitkeep
+生成结果/*
+!生成结果/.gitkeep
